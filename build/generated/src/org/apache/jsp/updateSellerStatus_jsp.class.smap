@@ -1,0 +1,12 @@
+SMAP
+updateSellerStatus_jsp.java
+JSP
+*S JSP
+*F
++ 0 updateSellerStatus.jsp
+updateSellerStatus.jsp
+*L
+1,4:46
+6,76:51
+81:127
+*E
